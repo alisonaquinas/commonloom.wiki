@@ -11,11 +11,11 @@ Welcome to the Commonloom project wiki.
 | --- | --- | --- |
 | [[What is CommonLoom]] | High-level introduction for newer developers | Draft |
 | [[How Does It Work]] | Beginner-friendly compile pipeline walkthrough | Draft |
-| [[Getting Started]] | Local setup, first run, and common development workflows | Planned |
-| [[Architecture]] | System shape, major components, and data flow | Planned |
-| [[Operations]] | Deployment, configuration, monitoring, and maintenance notes | Planned |
-| [[Contributing]] | Contribution process, review expectations, and documentation standards | Planned |
-| [[FAQ]] | Short answers to recurring project questions | Planned |
+| [[Getting Started]] | Local setup, first run, and common development workflows | Draft |
+| [[Architecture]] | System shape, major components, and data flow | Draft |
+| [[Operations]] | Deployment, configuration, monitoring, and maintenance notes | Draft |
+| [[Contributing]] | Contribution process, review expectations, and documentation standards | Draft |
+| [[FAQ]] | Short answers to recurring project questions | Draft |
 
 ## Reference Application Notes
 
