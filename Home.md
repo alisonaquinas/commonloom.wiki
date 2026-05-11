@@ -2,9 +2,6 @@
 
 Welcome to the Commonloom project wiki.
 
-> [!NOTE]
-> This page is a starter map. Replace placeholders as the project docs settle.
-
 ## Start Here
 
 | Area | Purpose | Status |
