@@ -52,39 +52,6 @@ flowchart TD
     Home --> FAQ
 ```
 
-## First Pass Checklist
-
-- [ ] Define the project overview.
-- [ ] Document local setup.
-- [ ] Add a basic architecture map.
-- [ ] Capture required environment variables and configuration.
-- [ ] Add contribution and review guidance.
-- [ ] Create a troubleshooting section from real issues.
-
-## Page Template
-
-Use this lightweight shape for new wiki pages:
-
-```markdown
-# Page Title
-
-> [!TIP]
-> One sentence explaining when to use this page.
-
-## Summary
-
-Short context.
-
-## Details
-
-Concrete steps, diagrams, tables, or examples.
-
-## Related
-
-- [[Home]]
-- Link to relevant issue, pull request, release, or source file.
-```
-
 <details>
 <summary>Maintenance Notes</summary>
 
