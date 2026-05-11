@@ -32,7 +32,7 @@ Welcome to the Commonloom project wiki.
 - Capture decisions, tradeoffs, and operational knowledge while they are fresh.
 - Link back to source files, issues, pull requests, and releases where useful.
 
-## Suggested Wiki Structure
+## This Wiki's Structure
 
 ```mermaid
 flowchart TD
